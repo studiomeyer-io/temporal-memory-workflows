@@ -1,5 +1,7 @@
 <!-- studiomeyer-mcp-stack-banner:start -->
-> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** — Built in Mallorca 🌴 · ⭐ if you use it
+> **[More than memory. A brain for your AI.](https://studiomeyer.io)** · [studiomeyer.io](https://studiomeyer.io)
+>
+> Connects the dots. Learns from mistakes. Catches contradictions.
 <!-- studiomeyer-mcp-stack-banner:end -->
 
 # temporal-memory-workflows
@@ -38,7 +40,7 @@ That's Temporal's job. This repo packages reusable templates that pair Temporal 
 ├── infrastructure/
 │   └── dev2/                              # Docker Compose for local Temporal cluster
 ├── packages/
-│   └── memory-adapter/                    # Nex Memory bridge (search / learn / decide)
+│   └── memory-adapter/                    # StudioMeyer Memory bridge (search / learn / decide)
 └── templates/
     ├── 01-memory-aware-agent/             # T01 — read → reason → write
     ├── 02-operator-approval/              # T02 — signal-based HITL with timeout
